@@ -4,10 +4,14 @@ import SwiftUI
 struct DiscoveryView: View {
     var body: some View {
         ContentUnavailableView {
-            Label("Repeaters & Discovery", systemImage: "tower.broadcast")
+            Label("Repeaters & Discovery", systemImage: "point.3.connected.trianglepath.dotted")
         } description: {
             Text("Heard adverts, repeaters, and path information will appear here.")
         }
         .navigationTitle("Repeaters & Discovery")
     }
+}
+
+#Preview {
+    DiscoveryPreviewHost()
 }

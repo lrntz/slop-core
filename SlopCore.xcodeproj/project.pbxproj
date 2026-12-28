@@ -29,6 +29,7 @@
 		B9CBC2C25FD7205CE11CF8E9 /* CoreBluetoothTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E11E693A6C65FFEDC2BF4F /* CoreBluetoothTransport.swift */; };
 		B9F15C6C90BA5821A1D5E0B9 /* SlopCoreKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7FEEE39F30639188C4B2D95C /* SlopCoreKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		BF4767B40B704846A51413BA /* DeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D118CC71CE406CC1554F0371 /* DeviceView.swift */; };
+		C40C1A824C8287A5AD4F1B3B /* PreviewHosts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E1A0BD1071E4FE906144905 /* PreviewHosts.swift */; };
 		C49D0952BD375CA9D8903532 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF502FE9CE6424F77D5C6D16 /* RootView.swift */; };
 		CFC45541AFBD9A6109478CE4 /* CompanionClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30357A4A79A23B1D3A53C657 /* CompanionClientTests.swift */; };
 		DC4ED281CD8E8ABF72CF9D91 /* DiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749668FA7387EF6F476FF2EF /* DiscoveryView.swift */; };
@@ -90,6 +91,7 @@
 		3CB86CACC84A854F14670959 /* SlopCoreApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlopCoreApp.swift; sourceTree = "<group>"; };
 		40E1EE9F8A7F5EF24DA21B25 /* CommandEncodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandEncodingTests.swift; sourceTree = "<group>"; };
 		4981B72E2BF157C72F1B702B /* SelfInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfInfo.swift; sourceTree = "<group>"; };
+		5E1A0BD1071E4FE906144905 /* PreviewHosts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewHosts.swift; sourceTree = "<group>"; };
 		7372D32F9921AE30B0811900 /* SlopCoreKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SlopCoreKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		749668FA7387EF6F476FF2EF /* DiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryView.swift; sourceTree = "<group>"; };
 		7B969B6E13A3BCB43C07193F /* CompanionClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionClient.swift; sourceTree = "<group>"; };
@@ -168,6 +170,7 @@
 		5A3DB1D99E2A1999F4FAA0C9 /* App */ = {
 			isa = PBXGroup;
 			children = (
+				5E1A0BD1071E4FE906144905 /* PreviewHosts.swift */,
 				EF502FE9CE6424F77D5C6D16 /* RootView.swift */,
 				9BDC286566BB7A6479974BBF /* SettingsView.swift */,
 				3CB86CACC84A854F14670959 /* SlopCoreApp.swift */,
@@ -421,6 +424,7 @@
 				BF4767B40B704846A51413BA /* DeviceView.swift in Sources */,
 				DC4ED281CD8E8ABF72CF9D91 /* DiscoveryView.swift in Sources */,
 				025070D5C449B67E305B567D /* MessagesView.swift in Sources */,
+				C40C1A824C8287A5AD4F1B3B /* PreviewHosts.swift in Sources */,
 				C49D0952BD375CA9D8903532 /* RootView.swift in Sources */,
 				11738C60DFA5A46DC39B8018 /* SettingsView.swift in Sources */,
 				A827E397C98D6B7CBBFFC6FD /* SlopCoreApp.swift in Sources */,

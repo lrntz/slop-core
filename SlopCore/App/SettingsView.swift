@@ -28,3 +28,7 @@ struct SettingsView: View {
         .frame(width: 440)
     }
 }
+
+#Preview {
+    SettingsPreviewHost()
+}

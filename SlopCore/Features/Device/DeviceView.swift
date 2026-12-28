@@ -64,6 +64,7 @@ struct DeviceView: View {
                         NSPasteboard.general.setString(info.publicKeyHex, forType: .string)
                     }
                     .buttonStyle(.borderless)
+                    .padding(.leading, 6)
                 }
                 row("Advert type", info.isChatNode ? "Chat node" : "\(info.advertType)")
                 if info.latitude != 0 || info.longitude != 0 {
@@ -129,4 +130,12 @@ struct DeviceView: View {
         let tail = hex.suffix(8)
         return "\(head)…\(tail)"
     }
+}
+
+#Preview {
+    DevicePreviewHost()
+}
+
+#Preview("Connected device") {
+    ConnectedDevicePreviewHost()
 }

@@ -30,6 +30,11 @@ public enum CompanionClientError: Error, Equatable {
 public struct SessionInfo: Sendable, Equatable {
     public let selfInfo: SelfInfo
     public let deviceInfo: DeviceInfo
+
+    public init(selfInfo: SelfInfo, deviceInfo: DeviceInfo) {
+        self.selfInfo = selfInfo
+        self.deviceInfo = deviceInfo
+    }
 }
 
 /// Serialized request/response client for the MeshCore companion protocol.

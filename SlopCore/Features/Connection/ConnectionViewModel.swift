@@ -33,6 +33,15 @@ final class ConnectionViewModel {
             default: false
             }
         }
+
+        /// True while a connection attempt is in flight (scanning does not count:
+        /// tapping Connect on a discovered device stops the scan first).
+        var isConnecting: Bool {
+            switch self {
+            case .connecting, .awaitingPairing, .handshaking, .connected: true
+            default: false
+            }
+        }
     }
 
     private(set) var phase: Phase = .idle
@@ -169,6 +178,24 @@ final class ConnectionViewModel {
         try? await newClient.setDeviceTime()
         phase = .connected
         await refreshBattery()
+    }
+
+    /// Seeds fake state so SwiftUI previews can screenshot populated states.
+    /// (Not DEBUG-gated: preview hosts are compiled in all configurations.)
+    func simulateScanningForPreview(devices: [DiscoveredDevice]) {
+        phase = .scanning
+        self.devices = devices
+    }
+
+    func simulateAwaitingPairingForPreview() {
+        phase = .awaitingPairing
+    }
+
+    func simulateConnectedForPreview(session: SessionInfo, battery: BatteryInfo, deviceName: String) {
+        phase = .connected
+        self.session = session
+        self.battery = battery
+        connectedDeviceName = deviceName
     }
 
     private static func describe(_ error: Error) -> String {

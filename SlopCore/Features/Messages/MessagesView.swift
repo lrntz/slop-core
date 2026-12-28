@@ -11,3 +11,7 @@ struct MessagesView: View {
         .navigationTitle("Messages")
     }
 }
+
+#Preview {
+    MessagesPreviewHost()
+}

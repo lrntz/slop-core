@@ -86,26 +86,43 @@ struct ConnectionView: View {
                 Text("MeshCore companion radios appear here as “MeshCore-…”. Make sure your radio is powered on and running Companion Bluetooth firmware, and that no other app is connected to it.")
                     .foregroundStyle(.secondary)
             } else {
-                List(viewModel.devices) { device in
-                    HStack(spacing: 12) {
-                        Image(systemName: "dot.radiowaves.left.and.right")
-                            .foregroundStyle(.secondary)
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text(device.name)
-                            Text("\(device.rssi) dBm")
-                                .font(.caption)
+                // Plain stacked rows: a List nested in this ScrollView picks up
+                // its own content insets and renders indented/overlapping.
+                VStack(spacing: 0) {
+                    ForEach(Array(viewModel.devices.enumerated()), id: \.element.id) { index, device in
+                        HStack(spacing: 12) {
+                            Image(systemName: "dot.radiowaves.left.and.right")
                                 .foregroundStyle(.secondary)
-                                .monospacedDigit()
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(device.name)
+                                    .lineLimit(1)
+                                    .truncationMode(.middle)
+                                Text("\(device.rssi) dBm")
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                                    .monospacedDigit()
+                            }
+                            Spacer(minLength: 12)
+                            Button("Connect") {
+                                Task { await viewModel.connect(to: device) }
+                            }
+                            .disabled(viewModel.phase.isConnecting)
                         }
-                        Spacer()
-                        Button("Connect") {
-                            Task { await viewModel.connect(to: device) }
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 9)
+
+                        if index < viewModel.devices.count - 1 {
+                            Divider()
+                                .padding(.leading, 12)
                         }
-                        .disabled(viewModel.phase.isBusy)
                     }
-                    .padding(.vertical, 2)
                 }
-                .frame(minHeight: 160)
+                .background(Color(nsColor: .controlBackgroundColor), in: RoundedRectangle(cornerRadius: 10))
+                .overlay {
+                    RoundedRectangle(cornerRadius: 10)
+                        .strokeBorder(Color.primary.opacity(0.12), lineWidth: 1)
+                }
+                .frame(maxWidth: .infinity)
             }
         }
     }
@@ -143,8 +160,7 @@ struct ConnectionView: View {
                         if let battery = viewModel.battery {
                             GridRow {
                                 Text("Battery").foregroundStyle(.secondary)
-                                Text(battery.batteryVolts, format: .number.precision(.fractionLength(2)))
-                                    + Text(" V")
+                                Text(String(format: "%.2f V", battery.batteryVolts))
                             }
                         }
                     }
@@ -163,4 +179,20 @@ struct ConnectionView: View {
             }
         }
     }
+}
+
+#Preview {
+    ConnectionPreviewHost()
+}
+
+#Preview("Scanning with devices") {
+    ScanningPreviewHost()
+}
+
+#Preview("Connected") {
+    ConnectedPreviewHost()
+}
+
+#Preview("Awaiting pairing") {
+    PairingPreviewHost()
 }

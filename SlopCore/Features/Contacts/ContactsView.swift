@@ -11,3 +11,7 @@ struct ContactsView: View {
         .navigationTitle("Contacts")
     }
 }
+
+#Preview {
+    ContactsPreviewHost()
+}

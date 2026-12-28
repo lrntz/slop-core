@@ -15,7 +15,7 @@ enum SidebarItem: String, CaseIterable, Identifiable {
         case .connection: "dot.radiowaves.left.and.right"
         case .messages: "message"
         case .contacts: "person.2"
-        case .discovery: "tower.broadcast"
+        case .discovery: "point.3.connected.trianglepath.dotted"
         case .device: "cpu"
         }
     }
@@ -27,9 +27,12 @@ struct RootView: View {
 
     var body: some View {
         NavigationSplitView {
-            List(SidebarItem.allCases, selection: $selection) { item in
-                Label(item.rawValue, systemImage: item.systemImage)
-                    .tag(item)
+            VStack(spacing: 0) {
+                List(SidebarItem.allCases, selection: $selection) { item in
+                    Label(item.rawValue, systemImage: item.systemImage)
+                        .tag(item)
+                }
+                connectionStatusBar
             }
             .navigationSplitViewColumnWidth(min: 190, ideal: 220, max: 280)
         } detail: {
@@ -49,17 +52,6 @@ struct RootView: View {
         .frame(minWidth: 900, minHeight: 560)
         .toolbar {
             ToolbarItem(placement: .automatic) {
-                HStack(spacing: 8) {
-                    Circle()
-                        .fill(viewModel.isConnected ? Color.green : Color.secondary)
-                        .frame(width: 8, height: 8)
-                    Text(viewModel.connectedDeviceName ?? viewModel.phase.label)
-                        .foregroundStyle(.secondary)
-                }
-                .help(viewModel.phase.label)
-            }
-
-            ToolbarItem(placement: .automatic) {
                 if viewModel.isConnected {
                     Button("Disconnect", role: .destructive) {
                         viewModel.disconnect()
@@ -72,10 +64,50 @@ struct RootView: View {
                         viewModel.startScan()
                     } label: {
                         Label("Connect…", systemImage: "dot.radiowaves.left.and.right")
+                            .labelStyle(.titleAndIcon)
                     }
                     .disabled(viewModel.phase.isBusy)
                 }
             }
         }
     }
+
+    /// Connection status pinned under the sidebar (keeps the toolbar to a single action button).
+    private var connectionStatusBar: some View {
+        HStack(spacing: 8) {
+            Circle()
+                .fill(statusColor)
+                .frame(width: 8, height: 8)
+            Text(viewModel.connectedDeviceName ?? viewModel.phase.label)
+                .lineLimit(1)
+                .truncationMode(.middle)
+            Spacer(minLength: 4)
+            if viewModel.phase.isBusy {
+                ProgressView()
+                    .controlSize(.small)
+            }
+        }
+        .font(.callout)
+        .foregroundStyle(.secondary)
+        .padding(.horizontal, 12)
+        .padding(.vertical, 8)
+        .padding(.bottom, 6)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Color(nsColor: .controlBackgroundColor).opacity(0.6))
+        .overlay(alignment: .top) { Divider() }
+        .help(viewModel.phase.label)
+    }
+
+    private var statusColor: Color {
+        switch viewModel.phase {
+        case .connected: .green
+        case .failed: .red
+        case .idle: .secondary
+        default: .orange
+        }
+    }
+}
+
+#Preview {
+    RootPreviewHost()
 }
