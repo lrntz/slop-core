@@ -1,0 +1,19 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcshareddata/swiftpm/
+DerivedData/
+build/
+*.hmap
+
+# macOS
+.DS_Store
+
+# Swift Package Manager (scratch)
+.build/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~

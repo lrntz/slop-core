@@ -1,0 +1,73 @@
+# XcodeGen spec — source of truth for the generated .xcodeproj.
+# Regenerate with:  xcodegen generate
+# Adding a .swift file under any target's folder is enough; no pbxproj edits needed.
+name: MeshCoreMac
+
+options:
+  deploymentTarget:
+    macOS: "15.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  # Pure-Swift protocol + transport layer. No UI in here.
+  MeshCoreKit:
+    type: framework
+    platform: macOS
+    sources:
+      - path: MeshCoreKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.github.lrntz.meshcorekit
+        GENERATE_INFOPLIST_FILE: "YES"
+
+  # macOS app (SwiftUI). UI + CoreBluetooth transport live here for now;
+  # the transport sits behind MeshCoreKit's `MeshTransport` protocol.
+  MeshCoreMac:
+    type: application
+    platform: macOS
+    sources:
+      - path: MeshCoreMac
+    dependencies:
+      - target: MeshCoreKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.github.lrntz.meshcoremac
+        GENERATE_INFOPLIST_FILE: "YES"
+        INFOPLIST_KEY_CFBundleDisplayName: MeshCoreMac
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "MeshCoreMac uses Bluetooth to connect to your MeshCore companion radio."
+        # Development signing: ad-hoc + unsandboxed until issue #19 (sandbox/signing/notarization).
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_APP_SANDBOX: "NO"
+        ENABLE_HARDENED_RUNTIME: "NO"
+
+  MeshCoreKitTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: MeshCoreKitTests
+    dependencies:
+      - target: MeshCoreKit
+
+schemes:
+  MeshCoreMac:
+    build:
+      targets:
+        MeshCoreMac: all
+        MeshCoreKit: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - MeshCoreKitTests
+    analyze:
+      config: Debug
+    archive:
+      config: Release
