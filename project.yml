@@ -15,7 +15,7 @@ settings:
     CURRENT_PROJECT_VERSION: "1"
 
 targets:
-  # Pure-Swift protocol + transport layer. No UI in here.
+  # Protocol layer + CoreBluetooth transport. No UI in here.
   MeshCoreKit:
     type: framework
     platform: macOS
@@ -26,8 +26,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.github.lrntz.meshcorekit
         GENERATE_INFOPLIST_FILE: "YES"
 
-  # macOS app (SwiftUI). UI + CoreBluetooth transport live here for now;
-  # the transport sits behind MeshCoreKit's `MeshTransport` protocol.
+  # macOS app (SwiftUI). UI only; all radio work goes through MeshCoreKit.
   MeshCoreMac:
     type: application
     platform: macOS

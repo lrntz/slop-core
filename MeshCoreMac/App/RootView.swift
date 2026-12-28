@@ -22,6 +22,7 @@ enum SidebarItem: String, CaseIterable, Identifiable {
 }
 
 struct RootView: View {
+    @Environment(ConnectionViewModel.self) private var viewModel
     @State private var selection: SidebarItem? = .connection
 
     var body: some View {
@@ -34,7 +35,7 @@ struct RootView: View {
         } detail: {
             switch selection ?? .connection {
             case .connection:
-                ConnectionView()
+                ConnectionView(selection: $selection)
             case .messages:
                 MessagesView()
             case .contacts:
@@ -42,9 +43,39 @@ struct RootView: View {
             case .discovery:
                 DiscoveryView()
             case .device:
-                DeviceView()
+                DeviceView(selection: $selection)
             }
         }
         .frame(minWidth: 900, minHeight: 560)
+        .toolbar {
+            ToolbarItem(placement: .automatic) {
+                HStack(spacing: 8) {
+                    Circle()
+                        .fill(viewModel.isConnected ? Color.green : Color.secondary)
+                        .frame(width: 8, height: 8)
+                    Text(viewModel.connectedDeviceName ?? viewModel.phase.label)
+                        .foregroundStyle(.secondary)
+                }
+                .help(viewModel.phase.label)
+            }
+
+            ToolbarItem(placement: .automatic) {
+                if viewModel.isConnected {
+                    Button("Disconnect", role: .destructive) {
+                        viewModel.disconnect()
+                    }
+                } else if viewModel.phase == .scanning {
+                    Button("Stop Scan") { viewModel.stopScan() }
+                } else {
+                    Button {
+                        selection = .connection
+                        viewModel.startScan()
+                    } label: {
+                        Label("Connect…", systemImage: "dot.radiowaves.left.and.right")
+                    }
+                    .disabled(viewModel.phase.isBusy)
+                }
+            }
+        }
     }
 }

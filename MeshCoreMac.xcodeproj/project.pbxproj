@@ -19,8 +19,10 @@
 		74FFA0504586FC12399F3DA7 /* BatteryInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBCDFEB8B4C998EAC2D768BC /* BatteryInfo.swift */; };
 		77FB5BAFBF48BE0381849180 /* MeshCoreKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F415F9E42FB0E5CDD273202 /* MeshCoreKitTests.swift */; };
 		807BB22CECFF83FFED3C7778 /* CompanionFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E21EE6BF390C0072C92EBD7 /* CompanionFrame.swift */; };
+		8A08C0C251FDA78D3E7EE83A /* ConnectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD9DE4054E610B94EC1DD56B /* ConnectionViewModel.swift */; };
 		94702EFD3F235EADFA433180 /* MeshCoreMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 960A39FBADB6994E9F8A2B58 /* MeshCoreMacApp.swift */; };
 		A302BCDCD7977930C5016A81 /* CompanionCodes.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1A1DFEA973C3C636044D620 /* CompanionCodes.swift */; };
+		B10D2AA68BC80B23F774B864 /* CoreBluetoothTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99835C99C434AE411528719B /* CoreBluetoothTransport.swift */; };
 		B193A5E3021C91331F9E8506 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5808324C8BEAEFD4204C47C0 /* SettingsView.swift */; };
 		B43E3E02A4DDE829D39C3726 /* MeshCoreKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 701E3F59AA102AA0D24F969E /* MeshCoreKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		B6CD7A31C1BE3CD2F78B0441 /* CommandEncodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68C92C82A6DFFAC3D6635B6 /* CommandEncodingTests.swift */; };
@@ -88,6 +90,7 @@
 		7E21EE6BF390C0072C92EBD7 /* CompanionFrame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionFrame.swift; sourceTree = "<group>"; };
 		960A39FBADB6994E9F8A2B58 /* MeshCoreMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshCoreMacApp.swift; sourceTree = "<group>"; };
 		97AFB782F00D8AC8303535CD /* ContactsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsView.swift; sourceTree = "<group>"; };
+		99835C99C434AE411528719B /* CoreBluetoothTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreBluetoothTransport.swift; sourceTree = "<group>"; };
 		9AB02C5C8F06EC1C91BB9AC9 /* MessagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesView.swift; sourceTree = "<group>"; };
 		9F415F9E42FB0E5CDD273202 /* MeshCoreKitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshCoreKitTests.swift; sourceTree = "<group>"; };
 		A7C01AF8EC61101D314120B6 /* CompanionClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionClient.swift; sourceTree = "<group>"; };
@@ -101,6 +104,7 @@
 		DBCDFEB8B4C998EAC2D768BC /* BatteryInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryInfo.swift; sourceTree = "<group>"; };
 		DD487B48A4C9E55298635BFE /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		E2EDB063531E30A6756E46F1 /* MeshTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshTransport.swift; sourceTree = "<group>"; };
+		FD9DE4054E610B94EC1DD56B /* ConnectionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -221,6 +225,7 @@
 			isa = PBXGroup;
 			children = (
 				71D20D346965CCB43D1239EC /* ConnectionView.swift */,
+				FD9DE4054E610B94EC1DD56B /* ConnectionViewModel.swift */,
 			);
 			path = Connection;
 			sourceTree = "<group>";
@@ -268,6 +273,7 @@
 		F580D849E919272D9D414E38 /* Transport */ = {
 			isa = PBXGroup;
 			children = (
+				99835C99C434AE411528719B /* CoreBluetoothTransport.swift */,
 				E2EDB063531E30A6756E46F1 /* MeshTransport.swift */,
 			);
 			path = Transport;
@@ -386,6 +392,7 @@
 				FB384803E6F32B757014AA1D /* CompanionClient.swift in Sources */,
 				A302BCDCD7977930C5016A81 /* CompanionCodes.swift in Sources */,
 				807BB22CECFF83FFED3C7778 /* CompanionFrame.swift in Sources */,
+				B10D2AA68BC80B23F774B864 /* CoreBluetoothTransport.swift in Sources */,
 				19054A3E06A463F391AC568B /* DeviceInfo.swift in Sources */,
 				0D1CB680C92E305431E5213B /* MeshCoreKit.swift in Sources */,
 				27F4C3EFDB528074F4AB49C3 /* MeshTransport.swift in Sources */,
@@ -409,6 +416,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				12F5D07AFED32434E5AB938E /* ConnectionView.swift in Sources */,
+				8A08C0C251FDA78D3E7EE83A /* ConnectionViewModel.swift in Sources */,
 				2E2B20A3E6FF62D73D8D718D /* ContactsView.swift in Sources */,
 				D5F828E89F90C12E05D15034 /* DeviceView.swift in Sources */,
 				C955D67295F4B526AFF5E7A8 /* DiscoveryView.swift in Sources */,

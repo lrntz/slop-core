@@ -1,13 +1,14 @@
+import CoreBluetooth
 import Foundation
 
 // MARK: - BLE (Nordic UART Service naming, as used by MeshCore firmware)
 
 public enum MeshCoreBLE {
-    public static let serviceUUID = UUID(uuidString: "6E400001-B5A3-F393-E0A9-E50E24DCCA9E")!
+    public static let serviceUUID = CBUUID(string: "6E400001-B5A3-F393-E0A9-E50E24DCCA9E")
     /// App → firmware (write).
-    public static let rxCharacteristicUUID = UUID(uuidString: "6E400002-B5A3-F393-E0A9-E50E24DCCA9E")!
+    public static let rxCharacteristicUUID = CBUUID(string: "6E400002-B5A3-F393-E0A9-E50E24DCCA9E")
     /// Firmware → app (read/notify).
-    public static let txCharacteristicUUID = UUID(uuidString: "6E400003-B5A3-F393-E0A9-E50E24DCCA9E")!
+    public static let txCharacteristicUUID = CBUUID(string: "6E400003-B5A3-F393-E0A9-E50E24DCCA9E")
 
     /// Firmware drops frames larger than this; one frame per GATT operation.
     public static let maxFrameSize = 172
