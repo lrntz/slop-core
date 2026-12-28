@@ -12,7 +12,7 @@ import os
 /// the operation is retried, which re-prompts.
 @MainActor
 public final class CoreBluetoothTransport: NSObject, MeshTransport {
-    private let log = Logger(subsystem: "com.github.lrntz.meshcorekit", category: "BLETransport")
+    private let log = Logger(subsystem: "com.github.lrntz.slopcorekit", category: "BLETransport")
 
     private lazy var central: CBCentralManager = CBCentralManager(
         delegate: self,

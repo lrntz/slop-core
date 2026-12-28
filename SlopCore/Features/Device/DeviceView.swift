@@ -1,5 +1,5 @@
 import AppKit
-import MeshCoreKit
+import SlopCoreKit
 import SwiftUI
 
 struct DeviceView: View {

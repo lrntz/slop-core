@@ -1,5 +1,5 @@
 import Foundation
-import MeshCoreKit
+import SlopCoreKit
 import Observation
 
 /// Drives scanning, PIN pairing, the protocol handshake, and disconnects.

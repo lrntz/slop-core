@@ -1,13 +1,13 @@
 import XCTest
-@testable import MeshCoreKit
+@testable import SlopCoreKit
 
 final class CommandEncodingTests: XCTestCase {
     func testAppStartLayout() {
-        let data = CompanionCommand.appStart(appName: "MeshCoreMac")
-        XCTAssertEqual(data.count, 8 + "MeshCoreMac".count)
+        let data = CompanionCommand.appStart(appName: "SlopCore")
+        XCTAssertEqual(data.count, 8 + "SlopCore".count)
         XCTAssertEqual(data[0], CompanionCommandCode.appStart.rawValue)
         XCTAssertEqual([UInt8](data[1 ..< 8]), [0, 0, 0, 0, 0, 0, 0])
-        XCTAssertEqual(String(decoding: data[8...], as: UTF8.self), "MeshCoreMac")
+        XCTAssertEqual(String(decoding: data[8...], as: UTF8.self), "SlopCore")
     }
 
     func testDeviceQuery() {

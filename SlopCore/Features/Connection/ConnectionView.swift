@@ -1,4 +1,4 @@
-import MeshCoreKit
+import SlopCoreKit
 import SwiftUI
 
 struct ConnectionView: View {

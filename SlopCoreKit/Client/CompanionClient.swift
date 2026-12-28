@@ -68,13 +68,13 @@ public actor CompanionClient {
     // MARK: - Handshake (issue #5)
 
     /// Documented init sequence: AppStart → SelfInfo, then DeviceQuery → DeviceInfo.
-    public func handshake(appName: String = "MeshCoreMac") async throws -> SessionInfo {
+    public func handshake(appName: String = "SlopCore") async throws -> SessionInfo {
         let selfInfo = try await appStart(appName: appName)
         let deviceInfo = try await deviceQuery()
         return SessionInfo(selfInfo: selfInfo, deviceInfo: deviceInfo)
     }
 
-    public func appStart(appName: String = "MeshCoreMac") async throws -> SelfInfo {
+    public func appStart(appName: String = "SlopCore") async throws -> SelfInfo {
         let frame = try await perform(
             CompanionCommand.appStart(appName: appName),
             expected: [CompanionResponseCode.selfInfo.rawValue]

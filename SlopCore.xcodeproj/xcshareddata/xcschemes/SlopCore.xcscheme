@@ -16,10 +16,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "5203718A18F504419766CA86"
-               BuildableName = "MeshCoreKit.framework"
-               BlueprintName = "MeshCoreKit"
-               ReferencedContainer = "container:MeshCoreMac.xcodeproj">
+               BlueprintIdentifier = "12907B7349A240540E3A146B"
+               BuildableName = "SlopCore.app"
+               BlueprintName = "SlopCore"
+               ReferencedContainer = "container:SlopCore.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -30,10 +30,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "8C9BF7ACB3B70805DEC054B7"
-               BuildableName = "MeshCoreMac.app"
-               BlueprintName = "MeshCoreMac"
-               ReferencedContainer = "container:MeshCoreMac.xcodeproj">
+               BlueprintIdentifier = "9EC0D4AF104F6D79717E2D3C"
+               BuildableName = "SlopCoreKit.framework"
+               BlueprintName = "SlopCoreKit"
+               ReferencedContainer = "container:SlopCore.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -47,10 +47,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "5203718A18F504419766CA86"
-            BuildableName = "MeshCoreKit.framework"
-            BlueprintName = "MeshCoreKit"
-            ReferencedContainer = "container:MeshCoreMac.xcodeproj">
+            BlueprintIdentifier = "12907B7349A240540E3A146B"
+            BuildableName = "SlopCore.app"
+            BlueprintName = "SlopCore"
+            ReferencedContainer = "container:SlopCore.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -59,10 +59,10 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "86080D50E9062E48BAC624B7"
-               BuildableName = "MeshCoreKitTests.xctest"
-               BlueprintName = "MeshCoreKitTests"
-               ReferencedContainer = "container:MeshCoreMac.xcodeproj">
+               BlueprintIdentifier = "B81A42FB51332EFCCB99B839"
+               BuildableName = "SlopCoreKitTests.xctest"
+               BlueprintName = "SlopCoreKitTests"
+               ReferencedContainer = "container:SlopCore.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -79,15 +79,16 @@
       debugDocumentVersioning = "YES"
       debugServiceExtension = "internal"
       allowLocationSimulation = "YES">
-      <MacroExpansion>
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "5203718A18F504419766CA86"
-            BuildableName = "MeshCoreKit.framework"
-            BlueprintName = "MeshCoreKit"
-            ReferencedContainer = "container:MeshCoreMac.xcodeproj">
+            BlueprintIdentifier = "12907B7349A240540E3A146B"
+            BuildableName = "SlopCore.app"
+            BlueprintName = "SlopCore"
+            ReferencedContainer = "container:SlopCore.xcodeproj">
          </BuildableReference>
-      </MacroExpansion>
+      </BuildableProductRunnable>
       <CommandLineArguments>
       </CommandLineArguments>
    </LaunchAction>
@@ -97,15 +98,16 @@
       savedToolIdentifier = ""
       useCustomWorkingDirectory = "NO"
       debugDocumentVersioning = "YES">
-      <MacroExpansion>
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "5203718A18F504419766CA86"
-            BuildableName = "MeshCoreKit.framework"
-            BlueprintName = "MeshCoreKit"
-            ReferencedContainer = "container:MeshCoreMac.xcodeproj">
+            BlueprintIdentifier = "12907B7349A240540E3A146B"
+            BuildableName = "SlopCore.app"
+            BlueprintName = "SlopCore"
+            ReferencedContainer = "container:SlopCore.xcodeproj">
          </BuildableReference>
-      </MacroExpansion>
+      </BuildableProductRunnable>
    </ProfileAction>
    <AnalyzeAction
       buildConfiguration = "Debug">

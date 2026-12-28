@@ -1,5 +1,5 @@
 import XCTest
-@testable import MeshCoreKit
+@testable import SlopCoreKit
 
 /// Fixture builders shared by parsing tests.
 enum Fixtures {

@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct MeshCoreMacApp: App {
+struct SlopCoreApp: App {
     @State private var connectionViewModel = ConnectionViewModel()
 
     var body: some Scene {

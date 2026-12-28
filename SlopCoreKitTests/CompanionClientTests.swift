@@ -1,5 +1,5 @@
 import XCTest
-@testable import MeshCoreKit
+@testable import SlopCoreKit
 
 final class FakeTransport: MeshTransport, @unchecked Sendable {
     var onPairingRequired: (@Sendable () -> Void)?

@@ -1,7 +1,7 @@
 # XcodeGen spec — source of truth for the generated .xcodeproj.
 # Regenerate with:  xcodegen generate
 # Adding a .swift file under any target's folder is enough; no pbxproj edits needed.
-name: MeshCoreMac
+name: SlopCore
 
 options:
   deploymentTarget:
@@ -16,59 +16,59 @@ settings:
 
 targets:
   # Protocol layer + CoreBluetooth transport. No UI in here.
-  MeshCoreKit:
+  SlopCoreKit:
     type: framework
     platform: macOS
     sources:
-      - path: MeshCoreKit
+      - path: SlopCoreKit
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.github.lrntz.meshcorekit
+        PRODUCT_BUNDLE_IDENTIFIER: com.github.lrntz.slopcorekit
         GENERATE_INFOPLIST_FILE: "YES"
 
-  # macOS app (SwiftUI). UI only; all radio work goes through MeshCoreKit.
-  MeshCoreMac:
+  # macOS app (SwiftUI). UI only; all radio work goes through SlopCoreKit.
+  SlopCore:
     type: application
     platform: macOS
     sources:
-      - path: MeshCoreMac
+      - path: SlopCore
     dependencies:
-      - target: MeshCoreKit
+      - target: SlopCoreKit
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.github.lrntz.meshcoremac
+        PRODUCT_BUNDLE_IDENTIFIER: com.github.lrntz.slopcore
         GENERATE_INFOPLIST_FILE: "YES"
-        INFOPLIST_KEY_CFBundleDisplayName: MeshCoreMac
-        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "MeshCoreMac uses Bluetooth to connect to your MeshCore companion radio."
+        INFOPLIST_KEY_CFBundleDisplayName: SlopCore
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "SlopCore uses Bluetooth to connect to your MeshCore companion radio."
         # Development signing: ad-hoc + unsandboxed until issue #19 (sandbox/signing/notarization).
         CODE_SIGN_STYLE: Automatic
         CODE_SIGN_IDENTITY: "-"
         ENABLE_APP_SANDBOX: "NO"
         ENABLE_HARDENED_RUNTIME: "NO"
 
-  MeshCoreKitTests:
+  SlopCoreKitTests:
     type: bundle.unit-test
     platform: macOS
     sources:
-      - path: MeshCoreKitTests
+      - path: SlopCoreKitTests
     dependencies:
-      - target: MeshCoreKit
+      - target: SlopCoreKit
     settings:
       base:
         GENERATE_INFOPLIST_FILE: "YES"
 
 schemes:
-  MeshCoreMac:
+  SlopCore:
     build:
       targets:
-        MeshCoreMac: all
-        MeshCoreKit: all
+        SlopCore: all
+        SlopCoreKit: all
     run:
       config: Debug
     test:
       config: Debug
       targets:
-        - MeshCoreKitTests
+        - SlopCoreKitTests
     analyze:
       config: Debug
     archive:

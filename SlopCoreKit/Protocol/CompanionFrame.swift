@@ -56,7 +56,7 @@ extension Data {
 public enum CompanionCommand {
 
     /// `CMD_APP_START`: code, 7 reserved zero bytes, then the app name.
-    public static func appStart(appName: String = "MeshCoreMac") -> Data {
+    public static func appStart(appName: String = "SlopCore") -> Data {
         var data = Data([CompanionCommandCode.appStart.rawValue])
         data.append(Data(repeating: 0, count: 7))
         data.append(appName.data(using: .utf8) ?? Data())
@@ -64,7 +64,7 @@ public enum CompanionCommand {
     }
 
     /// `CMD_DEVICE_QUERY`: code + app-target protocol version.
-    public static func deviceQuery(targetVersion: UInt8 = MeshCoreKit.appTargetVersion) -> Data {
+    public static func deviceQuery(targetVersion: UInt8 = SlopCoreKit.appTargetVersion) -> Data {
         Data([CompanionCommandCode.deviceQuery.rawValue, targetVersion])
     }
 
