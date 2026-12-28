@@ -54,6 +54,9 @@ targets:
       - path: MeshCoreKitTests
     dependencies:
       - target: MeshCoreKit
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: "YES"
 
 schemes:
   MeshCoreMac:

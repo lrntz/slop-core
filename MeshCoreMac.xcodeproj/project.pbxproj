@@ -10,17 +10,28 @@
 		0ABBD0003985E66613540FDD /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD487B48A4C9E55298635BFE /* RootView.swift */; };
 		0D1CB680C92E305431E5213B /* MeshCoreKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B65D88AD167850E74057465A /* MeshCoreKit.swift */; };
 		12F5D07AFED32434E5AB938E /* ConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71D20D346965CCB43D1239EC /* ConnectionView.swift */; };
+		19054A3E06A463F391AC568B /* DeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAC8EE36174ED6E6DC9A5BDA /* DeviceInfo.swift */; };
+		249AA3636BE18B007976E515 /* CompanionClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5211B249C1B0EFC7CFA42551 /* CompanionClientTests.swift */; };
+		27F4C3EFDB528074F4AB49C3 /* MeshTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2EDB063531E30A6756E46F1 /* MeshTransport.swift */; };
 		2E2B20A3E6FF62D73D8D718D /* ContactsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97AFB782F00D8AC8303535CD /* ContactsView.swift */; };
 		5063BA526272368B648BDDFA /* MeshCoreKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 701E3F59AA102AA0D24F969E /* MeshCoreKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		562C863225093B4AE10AFE2E /* ResponseParsingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45A22D7FD61D0A18245C7499 /* ResponseParsingTests.swift */; };
+		74FFA0504586FC12399F3DA7 /* BatteryInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBCDFEB8B4C998EAC2D768BC /* BatteryInfo.swift */; };
 		77FB5BAFBF48BE0381849180 /* MeshCoreKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F415F9E42FB0E5CDD273202 /* MeshCoreKitTests.swift */; };
+		807BB22CECFF83FFED3C7778 /* CompanionFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E21EE6BF390C0072C92EBD7 /* CompanionFrame.swift */; };
 		94702EFD3F235EADFA433180 /* MeshCoreMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 960A39FBADB6994E9F8A2B58 /* MeshCoreMacApp.swift */; };
+		A302BCDCD7977930C5016A81 /* CompanionCodes.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1A1DFEA973C3C636044D620 /* CompanionCodes.swift */; };
 		B193A5E3021C91331F9E8506 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5808324C8BEAEFD4204C47C0 /* SettingsView.swift */; };
 		B43E3E02A4DDE829D39C3726 /* MeshCoreKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 701E3F59AA102AA0D24F969E /* MeshCoreKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		B6CD7A31C1BE3CD2F78B0441 /* CommandEncodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68C92C82A6DFFAC3D6635B6 /* CommandEncodingTests.swift */; };
+		BABF8EB1701AB288C52DA088 /* SelfInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AB5A9B2BE611961E9DF00D6 /* SelfInfo.swift */; };
 		C955D67295F4B526AFF5E7A8 /* DiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFC7453C944637AADEEE6622 /* DiscoveryView.swift */; };
 		CDAC4198F7FB1075CE1F8A3C /* MeshCoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 701E3F59AA102AA0D24F969E /* MeshCoreKit.framework */; };
 		D0A057AC2D06DBC28B5201D2 /* MeshCoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 701E3F59AA102AA0D24F969E /* MeshCoreKit.framework */; };
 		D5F828E89F90C12E05D15034 /* DeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0819B131E8F2DA1D2AE69FFD /* DeviceView.swift */; };
+		E257291141A4E25929C09770 /* ByteReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE6C41955A38A65E824BD8CA /* ByteReader.swift */; };
 		F27260E8C248F29F06558AB2 /* MessagesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AB02C5C8F06EC1C91BB9AC9 /* MessagesView.swift */; };
+		FB384803E6F32B757014AA1D /* CompanionClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C01AF8EC61101D314120B6 /* CompanionClient.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -67,18 +78,29 @@
 
 /* Begin PBXFileReference section */
 		0819B131E8F2DA1D2AE69FFD /* DeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceView.swift; sourceTree = "<group>"; };
+		0AB5A9B2BE611961E9DF00D6 /* SelfInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfInfo.swift; sourceTree = "<group>"; };
 		3DE3C73499500C29A157C3EE /* MeshCoreMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeshCoreMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		45A22D7FD61D0A18245C7499 /* ResponseParsingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseParsingTests.swift; sourceTree = "<group>"; };
+		5211B249C1B0EFC7CFA42551 /* CompanionClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionClientTests.swift; sourceTree = "<group>"; };
 		5808324C8BEAEFD4204C47C0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		701E3F59AA102AA0D24F969E /* MeshCoreKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MeshCoreKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		71D20D346965CCB43D1239EC /* ConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionView.swift; sourceTree = "<group>"; };
+		7E21EE6BF390C0072C92EBD7 /* CompanionFrame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionFrame.swift; sourceTree = "<group>"; };
 		960A39FBADB6994E9F8A2B58 /* MeshCoreMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshCoreMacApp.swift; sourceTree = "<group>"; };
 		97AFB782F00D8AC8303535CD /* ContactsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsView.swift; sourceTree = "<group>"; };
 		9AB02C5C8F06EC1C91BB9AC9 /* MessagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesView.swift; sourceTree = "<group>"; };
 		9F415F9E42FB0E5CDD273202 /* MeshCoreKitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshCoreKitTests.swift; sourceTree = "<group>"; };
+		A7C01AF8EC61101D314120B6 /* CompanionClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionClient.swift; sourceTree = "<group>"; };
 		AFC7453C944637AADEEE6622 /* DiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryView.swift; sourceTree = "<group>"; };
 		B65D88AD167850E74057465A /* MeshCoreKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshCoreKit.swift; sourceTree = "<group>"; };
+		B68C92C82A6DFFAC3D6635B6 /* CommandEncodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandEncodingTests.swift; sourceTree = "<group>"; };
+		BE6C41955A38A65E824BD8CA /* ByteReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ByteReader.swift; sourceTree = "<group>"; };
+		C1A1DFEA973C3C636044D620 /* CompanionCodes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionCodes.swift; sourceTree = "<group>"; };
 		DA71C48F2D6DE616763FA822 /* MeshCoreKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MeshCoreKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAC8EE36174ED6E6DC9A5BDA /* DeviceInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceInfo.swift; sourceTree = "<group>"; };
+		DBCDFEB8B4C998EAC2D768BC /* BatteryInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryInfo.swift; sourceTree = "<group>"; };
 		DD487B48A4C9E55298635BFE /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		E2EDB063531E30A6756E46F1 /* MeshTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshTransport.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -118,6 +140,16 @@
 			path = MeshCoreMac;
 			sourceTree = "<group>";
 		};
+		29AD27A0751521A67312D44A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DBCDFEB8B4C998EAC2D768BC /* BatteryInfo.swift */,
+				DAC8EE36174ED6E6DC9A5BDA /* DeviceInfo.swift */,
+				0AB5A9B2BE611961E9DF00D6 /* SelfInfo.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
 		33DB986D7DA697C122849240 /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -139,9 +171,20 @@
 		6196CD9D9D35A0CB1C49F680 /* MeshCoreKitTests */ = {
 			isa = PBXGroup;
 			children = (
+				B68C92C82A6DFFAC3D6635B6 /* CommandEncodingTests.swift */,
+				5211B249C1B0EFC7CFA42551 /* CompanionClientTests.swift */,
 				9F415F9E42FB0E5CDD273202 /* MeshCoreKitTests.swift */,
+				45A22D7FD61D0A18245C7499 /* ResponseParsingTests.swift */,
 			);
 			path = MeshCoreKitTests;
+			sourceTree = "<group>";
+		};
+		80DF58DF00C8027D045C2422 /* Internal */ = {
+			isa = PBXGroup;
+			children = (
+				BE6C41955A38A65E824BD8CA /* ByteReader.swift */,
+			);
+			path = Internal;
 			sourceTree = "<group>";
 		};
 		9077D361409D8096871864E4 /* Features */ = {
@@ -186,6 +229,11 @@
 			isa = PBXGroup;
 			children = (
 				B65D88AD167850E74057465A /* MeshCoreKit.swift */,
+				FE1F4AFEEE16797622E94169 /* Client */,
+				80DF58DF00C8027D045C2422 /* Internal */,
+				29AD27A0751521A67312D44A /* Models */,
+				F332E02EB28F495D0D5C4E43 /* Protocol */,
+				F580D849E919272D9D414E38 /* Transport */,
 			);
 			path = MeshCoreKit;
 			sourceTree = "<group>";
@@ -206,6 +254,31 @@
 				AFC7453C944637AADEEE6622 /* DiscoveryView.swift */,
 			);
 			path = Discovery;
+			sourceTree = "<group>";
+		};
+		F332E02EB28F495D0D5C4E43 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				C1A1DFEA973C3C636044D620 /* CompanionCodes.swift */,
+				7E21EE6BF390C0072C92EBD7 /* CompanionFrame.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		F580D849E919272D9D414E38 /* Transport */ = {
+			isa = PBXGroup;
+			children = (
+				E2EDB063531E30A6756E46F1 /* MeshTransport.swift */,
+			);
+			path = Transport;
+			sourceTree = "<group>";
+		};
+		FE1F4AFEEE16797622E94169 /* Client */ = {
+			isa = PBXGroup;
+			children = (
+				A7C01AF8EC61101D314120B6 /* CompanionClient.swift */,
+			);
+			path = Client;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -308,7 +381,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74FFA0504586FC12399F3DA7 /* BatteryInfo.swift in Sources */,
+				E257291141A4E25929C09770 /* ByteReader.swift in Sources */,
+				FB384803E6F32B757014AA1D /* CompanionClient.swift in Sources */,
+				A302BCDCD7977930C5016A81 /* CompanionCodes.swift in Sources */,
+				807BB22CECFF83FFED3C7778 /* CompanionFrame.swift in Sources */,
+				19054A3E06A463F391AC568B /* DeviceInfo.swift in Sources */,
 				0D1CB680C92E305431E5213B /* MeshCoreKit.swift in Sources */,
+				27F4C3EFDB528074F4AB49C3 /* MeshTransport.swift in Sources */,
+				BABF8EB1701AB288C52DA088 /* SelfInfo.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -316,7 +397,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B6CD7A31C1BE3CD2F78B0441 /* CommandEncodingTests.swift in Sources */,
+				249AA3636BE18B007976E515 /* CompanionClientTests.swift in Sources */,
 				77FB5BAFBF48BE0381849180 /* MeshCoreKitTests.swift in Sources */,
+				562C863225093B4AE10AFE2E /* ResponseParsingTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -423,6 +507,7 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -516,6 +601,7 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
