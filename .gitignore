@@ -4,6 +4,7 @@ xcuserdata/
 *.xcworkspace/xcshareddata/swiftpm/
 DerivedData/
 build/
+/builds/
 *.hmap
 
 # macOS
