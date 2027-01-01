@@ -14,17 +14,25 @@
 		1F8F32C8F95BD0EB8892D604 /* CompanionCodes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C5750BB175CB10196BDEB3A /* CompanionCodes.swift */; };
 		2F4E1D40F70413AC347ED161 /* MeshTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B665886C227FF0F1A667BB /* MeshTransport.swift */; };
 		30703EE0CE76A4568628399C /* ContactsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0098834CDB4E0DFDF3D87ED6 /* ContactsView.swift */; };
+		32A01BC9A6CD2CCB32AADA0F /* PushEvents.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA82C9789A3360BE982038A3 /* PushEvents.swift */; };
+		41682EE6A0D7EEA8BE7D6693 /* PathLength.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA13D6FE8B099EC2054DA5F9 /* PathLength.swift */; };
+		422C9064F7C847FDCB947187 /* ChannelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FEB469FA24EC88202AAB8A1 /* ChannelTests.swift */; };
 		44E2CD415D75F8567A09DDCA /* CommandEncodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E1EE9F8A7F5EF24DA21B25 /* CommandEncodingTests.swift */; };
 		508E8ED8FA6BB719B798E952 /* SelfInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4981B72E2BF157C72F1B702B /* SelfInfo.swift */; };
 		53859DE6A394DDC26E5EA2EB /* BatteryInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A39BC8835750030EC6B85CB8 /* BatteryInfo.swift */; };
 		5CA7F5DD05737556EA47AA0E /* SlopCoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7FEEE39F30639188C4B2D95C /* SlopCoreKit.framework */; };
+		753DDE8C319B7B56D1870A0E /* BuilderLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF22455EDB47D2CA9961FCB /* BuilderLayoutTests.swift */; };
 		78E3C7D8162B0FC8225D71C2 /* SlopCoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7FEEE39F30639188C4B2D95C /* SlopCoreKit.framework */; };
+		7A54A2A6815F9403BE8A489A /* ContactParsingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3780B71198CB0E3DF4EF76CE /* ContactParsingTests.swift */; };
 		86CD738A6F6779FCD58FD7A1 /* SlopCoreKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 284FD0D640D52B91B83FEC74 /* SlopCoreKitTests.swift */; };
 		8739CCA119141E6427A68054 /* ResponseParsingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 870F5FF5F5BCD12ECE5C24DF /* ResponseParsingTests.swift */; };
+		97A6065148D11665F1C4EE91 /* Contact.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9871EF5ECFA1F3DD6A61067A /* Contact.swift */; };
+		97ED797CF46768DEE5677D6C /* CompanionClientExtendedTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600D87CEBF6F131B56B36B4C /* CompanionClientExtendedTests.swift */; };
 		97F025EAE3632E0984DF939F /* ConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD89EF2A36710486588B85EF /* ConnectionView.swift */; };
 		9D6D6738ECCA2F9170D9236F /* ConnectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06F0AD75C1FDABAD121F03DD /* ConnectionViewModel.swift */; };
 		9F6D00E8FF4016B408700430 /* ByteReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8FA9C54F06BE23B97186E0D /* ByteReader.swift */; };
 		A827E397C98D6B7CBBFFC6FD /* SlopCoreApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CB86CACC84A854F14670959 /* SlopCoreApp.swift */; };
+		A8BAF2BFF801ADC17E4F47A3 /* ChannelInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D652281FA5AB4428003520 /* ChannelInfo.swift */; };
 		ABEFBB8E50122370E5358007 /* DeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 175216EA6D9DB4D001AC9EC1 /* DeviceInfo.swift */; };
 		B9CBC2C25FD7205CE11CF8E9 /* CoreBluetoothTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E11E693A6C65FFEDC2BF4F /* CoreBluetoothTransport.swift */; };
 		B9F15C6C90BA5821A1D5E0B9 /* SlopCoreKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7FEEE39F30639188C4B2D95C /* SlopCoreKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
@@ -32,9 +40,15 @@
 		C40C1A824C8287A5AD4F1B3B /* PreviewHosts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E1A0BD1071E4FE906144905 /* PreviewHosts.swift */; };
 		C49D0952BD375CA9D8903532 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF502FE9CE6424F77D5C6D16 /* RootView.swift */; };
 		CFC45541AFBD9A6109478CE4 /* CompanionClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30357A4A79A23B1D3A53C657 /* CompanionClientTests.swift */; };
+		D725F1BB4005C45FE108455E /* MessageParsingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B259B2EA490BFC0FFA5E1C /* MessageParsingTests.swift */; };
 		DC4ED281CD8E8ABF72CF9D91 /* DiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749668FA7387EF6F476FF2EF /* DiscoveryView.swift */; };
+		E2ED607FBE93A07DCE3DCFBF /* TuningParams.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B155D17FA1D239C44AC6A2D /* TuningParams.swift */; };
 		E3C57CDC11145D5414E29EB4 /* SlopCoreKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7FEEE39F30639188C4B2D95C /* SlopCoreKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		EE094FC4AE26F48B4ADEA9F4 /* SlopCoreKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D5F13696AFAE8F03BFCF7B0 /* SlopCoreKit.swift */; };
+		EEC0DC9EE3510554995CB5BE /* Messages.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8BA0B4A71D099D2AB924AE3 /* Messages.swift */; };
+		F1A2B3C4D5E6F7A8B9C0D1E2 /* ContactsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A2B3C4D5E6F7A8B9C0D1E3 /* ContactsViewModel.swift */; };
+		F2A3B4C5D6E7F8A9B0C1D2E3 /* MessagesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A3B4C5D6E7F8A9B0C1D2E4 /* MessagesViewModel.swift */; };
+		F3A4B5C6D7E8F9A0B1C2D3E4 /* DiscoveryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A4B5C6D7E8F9A0B1C2D3E5 /* DiscoveryViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -82,16 +96,22 @@
 /* Begin PBXFileReference section */
 		0098834CDB4E0DFDF3D87ED6 /* ContactsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsView.swift; sourceTree = "<group>"; };
 		06F0AD75C1FDABAD121F03DD /* ConnectionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionViewModel.swift; sourceTree = "<group>"; };
+		0B155D17FA1D239C44AC6A2D /* TuningParams.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuningParams.swift; sourceTree = "<group>"; };
 		0C11FE7577CF509D17710CC0 /* SlopCore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SlopCore.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		175216EA6D9DB4D001AC9EC1 /* DeviceInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceInfo.swift; sourceTree = "<group>"; };
+		17B259B2EA490BFC0FFA5E1C /* MessageParsingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageParsingTests.swift; sourceTree = "<group>"; };
+		1FEB469FA24EC88202AAB8A1 /* ChannelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelTests.swift; sourceTree = "<group>"; };
+		1FF22455EDB47D2CA9961FCB /* BuilderLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuilderLayoutTests.swift; sourceTree = "<group>"; };
 		284FD0D640D52B91B83FEC74 /* SlopCoreKitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlopCoreKitTests.swift; sourceTree = "<group>"; };
 		30357A4A79A23B1D3A53C657 /* CompanionClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionClientTests.swift; sourceTree = "<group>"; };
 		30B665886C227FF0F1A667BB /* MeshTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshTransport.swift; sourceTree = "<group>"; };
+		3780B71198CB0E3DF4EF76CE /* ContactParsingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactParsingTests.swift; sourceTree = "<group>"; };
 		3C5750BB175CB10196BDEB3A /* CompanionCodes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionCodes.swift; sourceTree = "<group>"; };
 		3CB86CACC84A854F14670959 /* SlopCoreApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlopCoreApp.swift; sourceTree = "<group>"; };
 		40E1EE9F8A7F5EF24DA21B25 /* CommandEncodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandEncodingTests.swift; sourceTree = "<group>"; };
 		4981B72E2BF157C72F1B702B /* SelfInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfInfo.swift; sourceTree = "<group>"; };
 		5E1A0BD1071E4FE906144905 /* PreviewHosts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewHosts.swift; sourceTree = "<group>"; };
+		600D87CEBF6F131B56B36B4C /* CompanionClientExtendedTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionClientExtendedTests.swift; sourceTree = "<group>"; };
 		7372D32F9921AE30B0811900 /* SlopCoreKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SlopCoreKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		749668FA7387EF6F476FF2EF /* DiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryView.swift; sourceTree = "<group>"; };
 		7B969B6E13A3BCB43C07193F /* CompanionClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionClient.swift; sourceTree = "<group>"; };
@@ -100,13 +120,21 @@
 		870F5FF5F5BCD12ECE5C24DF /* ResponseParsingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseParsingTests.swift; sourceTree = "<group>"; };
 		8D5F13696AFAE8F03BFCF7B0 /* SlopCoreKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlopCoreKit.swift; sourceTree = "<group>"; };
 		91E11E693A6C65FFEDC2BF4F /* CoreBluetoothTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreBluetoothTransport.swift; sourceTree = "<group>"; };
+		9871EF5ECFA1F3DD6A61067A /* Contact.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Contact.swift; sourceTree = "<group>"; };
 		9BDC286566BB7A6479974BBF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		A39BC8835750030EC6B85CB8 /* BatteryInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryInfo.swift; sourceTree = "<group>"; };
 		A9E1714B7B85B4300746E80E /* MessagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesView.swift; sourceTree = "<group>"; };
+		AA13D6FE8B099EC2054DA5F9 /* PathLength.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PathLength.swift; sourceTree = "<group>"; };
 		B8FA9C54F06BE23B97186E0D /* ByteReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ByteReader.swift; sourceTree = "<group>"; };
+		BA82C9789A3360BE982038A3 /* PushEvents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushEvents.swift; sourceTree = "<group>"; };
+		C3D652281FA5AB4428003520 /* ChannelInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelInfo.swift; sourceTree = "<group>"; };
 		CD89EF2A36710486588B85EF /* ConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionView.swift; sourceTree = "<group>"; };
 		D118CC71CE406CC1554F0371 /* DeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceView.swift; sourceTree = "<group>"; };
+		D8BA0B4A71D099D2AB924AE3 /* Messages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Messages.swift; sourceTree = "<group>"; };
 		EF502FE9CE6424F77D5C6D16 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F1A2B3C4D5E6F7A8B9C0D1E3 /* ContactsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsViewModel.swift; sourceTree = "<group>"; };
+		F2A3B4C5D6E7F8A9B0C1D2E4 /* MessagesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesViewModel.swift; sourceTree = "<group>"; };
+		F3A4B5C6D7E8F9A0B1C2D3E5 /* DiscoveryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -163,6 +191,7 @@
 			isa = PBXGroup;
 			children = (
 				B8FA9C54F06BE23B97186E0D /* ByteReader.swift */,
+				AA13D6FE8B099EC2054DA5F9 /* PathLength.swift */,
 			);
 			path = Internal;
 			sourceTree = "<group>";
@@ -182,6 +211,7 @@
 			isa = PBXGroup;
 			children = (
 				0098834CDB4E0DFDF3D87ED6 /* ContactsView.swift */,
+				F1A2B3C4D5E6F7A8B9C0D1E3 /* ContactsViewModel.swift */,
 			);
 			path = Contacts;
 			sourceTree = "<group>";
@@ -212,6 +242,7 @@
 			isa = PBXGroup;
 			children = (
 				A9E1714B7B85B4300746E80E /* MessagesView.swift */,
+				F2A3B4C5D6E7F8A9B0C1D2E4 /* MessagesViewModel.swift */,
 			);
 			path = Messages;
 			sourceTree = "<group>";
@@ -237,8 +268,13 @@
 		A6B07BEE0426E1910A66B061 /* SlopCoreKitTests */ = {
 			isa = PBXGroup;
 			children = (
+				1FF22455EDB47D2CA9961FCB /* BuilderLayoutTests.swift */,
+				1FEB469FA24EC88202AAB8A1 /* ChannelTests.swift */,
 				40E1EE9F8A7F5EF24DA21B25 /* CommandEncodingTests.swift */,
+				600D87CEBF6F131B56B36B4C /* CompanionClientExtendedTests.swift */,
 				30357A4A79A23B1D3A53C657 /* CompanionClientTests.swift */,
+				3780B71198CB0E3DF4EF76CE /* ContactParsingTests.swift */,
+				17B259B2EA490BFC0FFA5E1C /* MessageParsingTests.swift */,
 				870F5FF5F5BCD12ECE5C24DF /* ResponseParsingTests.swift */,
 				284FD0D640D52B91B83FEC74 /* SlopCoreKitTests.swift */,
 			);
@@ -258,6 +294,7 @@
 			isa = PBXGroup;
 			children = (
 				749668FA7387EF6F476FF2EF /* DiscoveryView.swift */,
+				F3A4B5C6D7E8F9A0B1C2D3E5 /* DiscoveryViewModel.swift */,
 			);
 			path = Discovery;
 			sourceTree = "<group>";
@@ -274,8 +311,13 @@
 			isa = PBXGroup;
 			children = (
 				A39BC8835750030EC6B85CB8 /* BatteryInfo.swift */,
+				C3D652281FA5AB4428003520 /* ChannelInfo.swift */,
+				9871EF5ECFA1F3DD6A61067A /* Contact.swift */,
 				175216EA6D9DB4D001AC9EC1 /* DeviceInfo.swift */,
+				D8BA0B4A71D099D2AB924AE3 /* Messages.swift */,
+				BA82C9789A3360BE982038A3 /* PushEvents.swift */,
 				4981B72E2BF157C72F1B702B /* SelfInfo.swift */,
+				0B155D17FA1D239C44AC6A2D /* TuningParams.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -390,8 +432,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				753DDE8C319B7B56D1870A0E /* BuilderLayoutTests.swift in Sources */,
+				422C9064F7C847FDCB947187 /* ChannelTests.swift in Sources */,
 				44E2CD415D75F8567A09DDCA /* CommandEncodingTests.swift in Sources */,
+				97ED797CF46768DEE5677D6C /* CompanionClientExtendedTests.swift in Sources */,
 				CFC45541AFBD9A6109478CE4 /* CompanionClientTests.swift in Sources */,
+				7A54A2A6815F9403BE8A489A /* ContactParsingTests.swift in Sources */,
+				D725F1BB4005C45FE108455E /* MessageParsingTests.swift in Sources */,
 				8739CCA119141E6427A68054 /* ResponseParsingTests.swift in Sources */,
 				86CD738A6F6779FCD58FD7A1 /* SlopCoreKitTests.swift in Sources */,
 			);
@@ -403,14 +450,20 @@
 			files = (
 				53859DE6A394DDC26E5EA2EB /* BatteryInfo.swift in Sources */,
 				9F6D00E8FF4016B408700430 /* ByteReader.swift in Sources */,
+				A8BAF2BFF801ADC17E4F47A3 /* ChannelInfo.swift in Sources */,
 				1F4DD0CDCF6BDB1D7CAA036D /* CompanionClient.swift in Sources */,
 				1F8F32C8F95BD0EB8892D604 /* CompanionCodes.swift in Sources */,
 				1C39004DF25BC14ACB918926 /* CompanionFrame.swift in Sources */,
+				97A6065148D11665F1C4EE91 /* Contact.swift in Sources */,
 				B9CBC2C25FD7205CE11CF8E9 /* CoreBluetoothTransport.swift in Sources */,
 				ABEFBB8E50122370E5358007 /* DeviceInfo.swift in Sources */,
 				2F4E1D40F70413AC347ED161 /* MeshTransport.swift in Sources */,
+				EEC0DC9EE3510554995CB5BE /* Messages.swift in Sources */,
+				41682EE6A0D7EEA8BE7D6693 /* PathLength.swift in Sources */,
+				32A01BC9A6CD2CCB32AADA0F /* PushEvents.swift in Sources */,
 				508E8ED8FA6BB719B798E952 /* SelfInfo.swift in Sources */,
 				EE094FC4AE26F48B4ADEA9F4 /* SlopCoreKit.swift in Sources */,
+				E2ED607FBE93A07DCE3DCFBF /* TuningParams.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -421,9 +474,12 @@
 				97F025EAE3632E0984DF939F /* ConnectionView.swift in Sources */,
 				9D6D6738ECCA2F9170D9236F /* ConnectionViewModel.swift in Sources */,
 				30703EE0CE76A4568628399C /* ContactsView.swift in Sources */,
+				F1A2B3C4D5E6F7A8B9C0D1E2 /* ContactsViewModel.swift in Sources */,
 				BF4767B40B704846A51413BA /* DeviceView.swift in Sources */,
 				DC4ED281CD8E8ABF72CF9D91 /* DiscoveryView.swift in Sources */,
+				F3A4B5C6D7E8F9A0B1C2D3E4 /* DiscoveryViewModel.swift in Sources */,
 				025070D5C449B67E305B567D /* MessagesView.swift in Sources */,
+				F2A3B4C5D6E7F8A9B0C1D2E3 /* MessagesViewModel.swift in Sources */,
 				C40C1A824C8287A5AD4F1B3B /* PreviewHosts.swift in Sources */,
 				C49D0952BD375CA9D8903532 /* RootView.swift in Sources */,
 				11738C60DFA5A46DC39B8018 /* SettingsView.swift in Sources */,

@@ -43,6 +43,49 @@ enum Fixtures {
         return CompanionFrame(code: CompanionResponseCode.selfInfo.rawValue, payload: payload)
     }
 
+    /// Contact record frame (RESP_CODE_CONTACT by default) with seeds the
+    /// tests can vary. `publicKeySeed` fills key bytes with seed, seed+1, …
+    static func contactFrame(
+        code: UInt8 = CompanionResponseCode.contact.rawValue,
+        publicKeySeed: UInt8 = 0,
+        advertType: UInt8 = 1,
+        flags: UInt8 = 0,
+        outPathLengthByte: UInt8 = 0xFF,
+        outPathSeed: UInt8 = 0xAA,
+        name: String = "Alice",
+        lastAdvert: UInt32 = 1_700_000_000,
+        latitudeE6: Int32 = 48_200_000,
+        longitudeE6: Int32 = -120_000,
+        lastModified: UInt32 = 1_700_000_100
+    ) -> CompanionFrame {
+        var payload = Data()
+        payload.append(Data((0 ..< 32).map { publicKeySeed &+ UInt8($0) }))
+        payload.append(advertType)
+        payload.append(flags)
+        payload.append(outPathLengthByte)
+        payload.append(Data((0 ..< 64).map { outPathSeed &+ UInt8($0) }))
+        payload.append(padded(name, 32))
+        payload.appendLE(lastAdvert)
+        payload.appendLE(latitudeE6)
+        payload.appendLE(longitudeE6)
+        payload.appendLE(lastModified)
+        return CompanionFrame(code: code, payload: payload)
+    }
+
+    static func channelInfoFrame(index: UInt8, name: String, secret: Data) -> CompanionFrame {
+        var payload = Data([index])
+        payload.append(padded(name, 32))
+        payload.append(secret)
+        return CompanionFrame(code: CompanionResponseCode.channelInfo.rawValue, payload: payload)
+    }
+
+    static func sentFrame(isFlood: Bool = true, ack: UInt32 = 0xDEADBEEF, timeoutMs: UInt32 = 7000) -> CompanionFrame {
+        var payload = Data([isFlood ? 1 : 0])
+        payload.appendLE(ack)
+        payload.appendLE(timeoutMs)
+        return CompanionFrame(code: CompanionResponseCode.sent.rawValue, payload: payload)
+    }
+
     static func batteryFrame() -> CompanionFrame {
         var payload = Data()
         payload.appendLE(UInt16(3900))

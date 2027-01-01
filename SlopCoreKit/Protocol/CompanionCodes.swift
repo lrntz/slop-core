@@ -10,8 +10,10 @@ public enum MeshCoreBLE {
     /// Firmware → app (read/notify).
     public static let txCharacteristicUUID = CBUUID(string: "6E400003-B5A3-F393-E0A9-E50E24DCCA9E")
 
-    /// Firmware drops frames larger than this; one frame per GATT operation.
-    public static let maxFrameSize = 172
+    /// `MAX_FRAME_SIZE` in the firmware's `BaseSerialInterface.h` (176);
+    /// one frame per GATT operation, this is only an upper bound on frames
+    /// the firmware's command buffer will hold.
+    public static let maxFrameSize = 176
 }
 
 // MARK: - Commands (app → firmware), from meshcore-dev/MeshCore examples/companion_radio/MyMesh.cpp

@@ -120,7 +120,7 @@ struct ConnectedDevicePreviewHost: View {
 @MainActor
 struct MessagesPreviewHost: View {
     var body: some View {
-        NavigationStack { MessagesView() }
+        NavigationStack { MessagesView(selection: .constant(.messages)) }
             .frame(width: 900, height: 600)
     }
 }
@@ -128,7 +128,7 @@ struct MessagesPreviewHost: View {
 @MainActor
 struct ContactsPreviewHost: View {
     var body: some View {
-        NavigationStack { ContactsView() }
+        NavigationStack { ContactsView(selection: .constant(.contacts)) }
             .frame(width: 900, height: 600)
     }
 }
@@ -136,7 +136,7 @@ struct ContactsPreviewHost: View {
 @MainActor
 struct DiscoveryPreviewHost: View {
     var body: some View {
-        NavigationStack { DiscoveryView() }
+        NavigationStack { DiscoveryView(selection: .constant(.discovery)) }
             .frame(width: 900, height: 600)
     }
 }

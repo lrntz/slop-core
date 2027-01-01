@@ -40,11 +40,11 @@ struct RootView: View {
             case .connection:
                 ConnectionView(selection: $selection)
             case .messages:
-                MessagesView()
+                MessagesView(selection: $selection)
             case .contacts:
-                ContactsView()
+                ContactsView(selection: $selection)
             case .discovery:
-                DiscoveryView()
+                DiscoveryView(selection: $selection)
             case .device:
                 DeviceView(selection: $selection)
             }

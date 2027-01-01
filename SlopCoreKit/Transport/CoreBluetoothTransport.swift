@@ -25,6 +25,12 @@ public final class CoreBluetoothTransport: NSObject, MeshTransport {
 
     public var onPairingRequired: (@Sendable () -> Void)?
 
+    public var onDisconnected: (@Sendable () -> Void)?
+
+    /// Set by `disconnect()` so the resulting delegate callback is not
+    /// reported as an unexpected drop.
+    private var disconnectRequestedByUser = false
+
     // Scanning
     private var scanContinuation: AsyncStream<[DiscoveredDevice]>.Continuation?
     private var knownPeripherals: [UUID: CBPeripheral] = [:]
@@ -73,6 +79,7 @@ public final class CoreBluetoothTransport: NSObject, MeshTransport {
     }
 
     public func connect(to device: DiscoveredDevice) async throws {
+        disconnectRequestedByUser = false
         guard let target = knownPeripherals[device.id]
             ?? central.retrievePeripherals(withIdentifiers: [device.id]).first
         else {
@@ -123,6 +130,7 @@ public final class CoreBluetoothTransport: NSObject, MeshTransport {
     }
 
     public func disconnect() {
+        disconnectRequestedByUser = true
         guard let peripheral else { return }
         central.cancelPeripheralConnection(peripheral)
         cleanupConnectionState()
@@ -280,7 +288,11 @@ extension CoreBluetoothTransport: CBCentralManagerDelegate {
         error: Error?
     ) {
         MainActor.assumeIsolated {
+            let unexpected = !disconnectRequestedByUser
             cleanupConnectionState()
+            if unexpected {
+                onDisconnected?()
+            }
             writeContinuation?.resume(throwing: MeshTransportError.notConnected)
             writeContinuation = nil
             let message = error.map { "The companion disconnected. (\(mapError($0).localizedDescription))" } ?? "disconnected"

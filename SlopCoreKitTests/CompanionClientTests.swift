@@ -3,6 +3,7 @@ import XCTest
 
 final class FakeTransport: MeshTransport, @unchecked Sendable {
     var onPairingRequired: (@Sendable () -> Void)?
+    var onDisconnected: (@Sendable () -> Void)?
 
     private let (stream, continuation) = AsyncStream<Data>.makeStream()
     var frames: AsyncStream<Data> { stream }

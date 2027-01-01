@@ -36,6 +36,10 @@ public enum MeshTransportError: Error, Equatable {
     }
 }
 
+extension MeshTransportError: LocalizedError {
+    public var errorDescription: String? { message }
+}
+
 /// Byte transport for companion-protocol frames.
 ///
 /// Implementations deliver exactly one protocol frame per `yieldFrame` and
@@ -48,6 +52,10 @@ public protocol MeshTransport: AnyObject, Sendable {
     /// Called when an operation is blocked on BLE pairing/encryption,
     /// i.e. macOS may be showing its system PIN dialog right now.
     var onPairingRequired: (@Sendable () -> Void)? { get set }
+
+    /// Called when an established connection drops unexpectedly (not via
+    /// `disconnect()`), so the app layer can schedule a reconnect.
+    var onDisconnected: (@Sendable () -> Void)? { get set }
 
     /// Scan and report the current result set whenever it changes.
     func startScan() async throws -> AsyncStream<[DiscoveredDevice]>

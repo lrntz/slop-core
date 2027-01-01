@@ -56,6 +56,10 @@ final class ConnectionViewModel {
     @ObservationIgnored private var client: CompanionClient?
     @ObservationIgnored private var scanTask: Task<Void, Never>?
 
+    /// The active companion protocol client, or nil when disconnected.
+    /// Feature view-models use this to issue commands (contacts, messages, channels).
+    var companionClient: CompanionClient? { client }
+
     private let lastDeviceIDKey = "lastCompanionPeripheralID"
     private let lastDeviceNameKey = "lastCompanionName"
 
